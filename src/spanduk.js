@@ -119,7 +119,7 @@ function renderKeteranganList() {
     14: 'Gedung Adm. & R. Turkey',
     16: 'Gedung Turkey / Sekolah',
     19: 'Dapur & Ruang Makan Putri',
-    20: 'Kantin Putri & Mess Ustazah',
+    20: 'Koperasi Putri',
   };
 
   reordered.forEach((loc) => {

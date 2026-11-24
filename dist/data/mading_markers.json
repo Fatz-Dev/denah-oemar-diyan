@@ -71,7 +71,7 @@
   },
   {
     "id": 6,
-    "name": "Asrama Putra",
+    "name": "Asrama Putra Shighor",
     "short": "Asrama Putra",
     "category": "Asrama",
     "desc": "Kompleks asrama santri putra (blok utara).",
@@ -113,7 +113,7 @@
   },
   {
     "id": 9,
-    "name": "Asrama Putra",
+    "name": "Asrama Putra Al-Jazīrah",
     "short": "Asrama Putra",
     "category": "Asrama",
     "desc": "Asrama santri putra (blok barat).",
@@ -239,7 +239,7 @@
   },
   {
     "id": 18,
-    "name": "Asrama Putri",
+    "name": "Asrama Putri Deniz & Salsabilla",
     "short": "Asrama Putri",
     "category": "Asrama",
     "desc": "Asrama santri putri (blok tengah).",
@@ -267,10 +267,10 @@
   },
   {
     "id": 20,
-    "name": "Kantin Putri & Mess Ustazah",
+    "name": "Koperasi Putri",
     "short": "Kantin Putri",
-    "category": "Hunian Staf",
-    "desc": "Kantin putri dan mess ustazah.",
+    "category": "Kopreasi Santri Putri",
+    "desc": "Kantin putri.",
     "lat": 5.397538,
     "lng": 95.4350454,
     "left": 49.07,
@@ -281,7 +281,7 @@
   },
   {
     "id": 21,
-    "name": "Asrama Putri",
+    "name": "Asrama Putri Sofa & Marwa",
     "short": "Asrama Putri",
     "category": "Asrama",
     "desc": "Asrama santri putri (blok selatan).",
@@ -323,10 +323,10 @@
   },
   {
     "id": 24,
-    "name": "Lapangan Bulu Tangkis",
-    "short": "Bulu Tangkis",
+    "name": "Lapangan Futsal",
+    "short": "Futsal",
     "category": "Olahraga",
-    "desc": "Lapangan bulu tangkis.",
+    "desc": "Lapangan Futsal.",
     "lat": 5.4000766,
     "lng": 95.4345082,
     "left": 40.76,

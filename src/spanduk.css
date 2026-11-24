@@ -891,6 +891,41 @@ html, body {
   padding-right: 14px;
 }
 
+.pengantar-tim {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 2px;
+}
+
+.pengantar-tim-title {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #0d2b52;
+  margin-bottom: 4px;
+  letter-spacing: 0.01em;
+}
+
+.pengantar-tim-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 14px;
+}
+
+.pengantar-tim-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pengantar-tim-col span {
+  font-size: 10px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
 .footer-location-card {
   background: linear-gradient(135deg, #0d2b52 0%, #194a88 100%);
   border: 2.5px solid #ffffff;
@@ -1043,10 +1078,11 @@ html, body {
 }
 
 .mading-main-grid.v2-main-grid {
-  grid-template-columns: 648px 910px;
+  grid-template-columns: 648px 1fr;
   gap: 14px;
   height: 615px;
   margin: 0 14px;
+  padding: 0;
 }
 
 .v2-map-card {
